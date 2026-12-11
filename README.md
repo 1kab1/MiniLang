@@ -1,5 +1,7 @@
 # MiniLang
 
+[![CI](https://github.com/1kab1/MiniLang/actions/workflows/ci.yml/badge.svg)](https://github.com/1kab1/MiniLang/actions/workflows/ci.yml)
+
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus)
 ![CMake](https://img.shields.io/badge/Build-CMake-064F8C?logo=cmake)
 ![GoogleTest](https://img.shields.io/badge/Testing-GoogleTest-green)
@@ -208,7 +210,7 @@ Local verification environment:
 | Tests failed | 0 |
 | Total test time | 0.26 seconds |
 
-GitHub Actions is configured to automatically build and test the project on Windows, Linux and macOS.
+GitHub Actions automatically builds and tests the project on Windows, Linux and macOS. All three platforms have successfully passed the CI pipeline.
 
 ## Project structure
 
@@ -283,3 +285,4 @@ Statement nodes share the expression hierarchy to keep the implementation compac
 ## Technologies
 
 C++17 | STL | RAII | OOP | Visitor Pattern | Recursive Descent Parsing | GoogleTest | CMake | GitHub Actions
+
